@@ -1,0 +1,230 @@
+/* ========================================
+   MENU MODAL
+   ======================================== */
+.menu-modal__backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  background: rgba(20, 28, 39, 0.6);
+  backdrop-filter: blur(8px);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 20px;
+  overflow-y: auto;
+  animation: fadeIn 0.25s ease-out;
+}
+
+.menu-modal {
+  background: var(--surface-container-lowest);
+  border-radius: var(--radius-xl);
+  width: 100%;
+  max-width: 720px;
+  max-height: calc(100vh - 80px);
+  overflow-y: auto;
+  animation: scaleIn 0.3s ease-out;
+  box-shadow: 0 32px 80px rgba(20, 28, 39, 0.18);
+}
+
+/* Header */
+.menu-modal__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 28px 32px 0;
+  position: sticky;
+  top: 0;
+  background: var(--surface-container-lowest);
+  z-index: 10;
+  padding-bottom: 20px;
+}
+
+.menu-modal__title {
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: var(--on-surface);
+}
+
+.menu-modal__subtitle {
+  font-size: 0.85rem;
+  color: var(--on-surface-variant);
+  margin-top: 4px;
+}
+
+.menu-modal__close {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-full);
+  background: var(--surface-container);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--on-surface);
+  transition: all var(--transition-fast);
+  flex-shrink: 0;
+}
+
+.menu-modal__close:hover {
+  background: var(--surface-container-high);
+  transform: rotate(90deg);
+}
+
+/* Allergens */
+.menu-modal__allergens {
+  display: flex;
+  gap: 12px;
+  margin: 0 32px;
+  padding: 14px 18px;
+  background: var(--primary-fixed);
+  border-radius: var(--radius-md);
+  align-items: flex-start;
+}
+
+.menu-modal__allergens svg {
+  flex-shrink: 0;
+  color: var(--primary);
+  margin-top: 2px;
+}
+
+.menu-modal__allergens p {
+  font-size: 0.8rem;
+  color: var(--on-primary-container);
+  line-height: 1.5;
+}
+
+/* Body */
+.menu-modal__body {
+  padding: 24px 32px;
+}
+
+/* Section */
+.menu-section {
+  margin-bottom: 32px;
+}
+
+.menu-section:last-child {
+  margin-bottom: 0;
+}
+
+.menu-section__title {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--secondary);
+  padding-bottom: 10px;
+  margin-bottom: 12px;
+  position: relative;
+}
+
+.menu-section__title::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 40px;
+  height: 2px;
+  background: var(--primary-container);
+  border-radius: 2px;
+}
+
+.menu-section__items {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+/* Menu Item */
+.menu-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 10px 0;
+  transition: background var(--transition-fast);
+  border-radius: var(--radius-sm);
+}
+
+.menu-item:hover {
+  background: var(--surface-container-low);
+  padding-left: 8px;
+  padding-right: 8px;
+}
+
+.menu-item__info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  flex: 1;
+}
+
+.menu-item__name {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--on-surface);
+}
+
+.menu-item__desc {
+  font-size: 0.78rem;
+  color: var(--on-surface-variant);
+  line-height: 1.4;
+}
+
+.menu-item__price {
+  font-family: var(--font-display);
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--primary);
+  white-space: nowrap;
+}
+
+/* Footer */
+.menu-modal__footer {
+  padding: 20px 32px 28px;
+  text-align: center;
+  background: var(--surface-container-low);
+  border-radius: 0 0 var(--radius-xl) var(--radius-xl);
+}
+
+.menu-modal__halal {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--secondary);
+  margin-bottom: 4px;
+}
+
+.menu-modal__disclaimer {
+  font-size: 0.78rem;
+  color: var(--on-surface-variant);
+  margin-bottom: 20px;
+}
+
+.menu-modal__order-btn {
+  font-size: 0.95rem;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  .menu-modal__backdrop {
+    padding: 0;
+  }
+  .menu-modal {
+    border-radius: 0;
+    max-height: 100vh;
+  }
+  .menu-modal__header {
+    padding: 20px 20px 16px;
+  }
+  .menu-modal__allergens {
+    margin: 0 20px;
+  }
+  .menu-modal__body {
+    padding: 20px;
+  }
+  .menu-modal__footer {
+    padding: 16px 20px 24px;
+  }
+  .menu-modal__title {
+    font-size: 1.4rem;
+  }
+}

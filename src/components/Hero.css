@@ -1,0 +1,129 @@
+/* ========================================
+   HERO SECTION
+   ======================================== */
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+
+.hero__bg-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+}
+
+.hero__overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(
+    135deg,
+    rgba(0, 80, 77, 0.88) 0%,
+    rgba(20, 28, 39, 0.75) 50%,
+    rgba(20, 28, 39, 0.55) 100%
+  );
+}
+
+.hero__content {
+  position: relative;
+  z-index: 2;
+  padding-top: 120px;
+  padding-bottom: 80px;
+  animation: fadeInUp 0.9s ease-out;
+}
+
+.hero__eyebrow {
+  color: var(--primary-container);
+  margin-bottom: 20px;
+  font-size: 0.8rem;
+}
+
+.hero__title {
+  font-size: 4rem;
+  font-weight: 800;
+  color: #ffffff;
+  line-height: 1.05;
+  margin-bottom: 24px;
+  letter-spacing: -0.03em;
+}
+
+.hero__title-accent {
+  color: var(--primary-container);
+}
+
+.hero__subtitle {
+  font-size: 1.1rem;
+  color: rgba(255, 255, 255, 0.8);
+  max-width: 520px;
+  line-height: 1.7;
+  margin-bottom: 40px;
+}
+
+.hero__actions {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.hero__btn {
+  padding: 16px 36px;
+  font-size: 1rem;
+}
+
+.hero__btn-secondary {
+  border-color: rgba(255, 255, 255, 0.2);
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.08);
+}
+.hero__btn-secondary:hover {
+  background: #ffffff;
+  color: var(--secondary);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .hero__title {
+    font-size: 2.5rem;
+  }
+  .hero__subtitle {
+    font-size: 1rem;
+  }
+  .hero__content {
+    padding-top: 140px;
+    padding-bottom: 60px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero__title {
+    font-size: 2rem;
+  }
+  .hero__actions {
+    flex-direction: column;
+    gap: 12px;
+  }
+  .hero__btn,
+  .hero__btn-secondary {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 360px) {
+  .hero__title {
+    font-size: 1.7rem;
+  }
+  .hero__subtitle {
+    font-size: 0.9rem;
+  }
+  .hero__content {
+    padding-top: 120px;
+    padding-bottom: 40px;
+  }
+}

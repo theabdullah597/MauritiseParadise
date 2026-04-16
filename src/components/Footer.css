@@ -1,0 +1,317 @@
+/* ========================================
+   FOOTER
+   ======================================== */
+.footer {
+  background: linear-gradient(rgba(20, 28, 39, 0.88), rgba(20, 28, 39, 0.88)),
+    url('/images/hero-noodles.png') center / cover no-repeat;
+  color: var(--inverse-on-surface);
+  padding: 72px 0 0;
+}
+
+.footer__top {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1.2fr;
+  gap: 40px;
+  padding-bottom: 48px;
+}
+
+/* ===== FOOTER LOGO (CSS Text Logo) ===== */
+.footer__logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.footer__logo-img {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  flex-shrink: 0;
+  display: block;
+}
+
+.footer__logo-mark {
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, var(--primary-container), var(--primary));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  box-shadow: 0 2px 16px rgba(243, 144, 1, 0.3);
+}
+
+.footer__logo-icon {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: #ffffff;
+  letter-spacing: -0.02em;
+  line-height: 1;
+}
+
+.footer__logo-text-group {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+}
+
+.footer__logo-name {
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: #ffffff;
+  letter-spacing: -0.01em;
+}
+
+.footer__logo-tagline {
+  font-family: var(--font-display);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--primary-container);
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+/* Brand Tagline */
+.footer__tagline {
+  font-size: 0.875rem;
+  color: rgba(234, 241, 255, 0.6);
+  line-height: 1.7;
+  max-width: 300px;
+}
+
+/* Contact Info with Icons */
+.footer__contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.footer__contact-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 0.84rem;
+  color: rgba(234, 241, 255, 0.8);
+  line-height: 1.5;
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+
+a.footer__contact-item:hover {
+  color: var(--primary-container);
+}
+
+.footer__contact-icon {
+  flex-shrink: 0;
+  margin-top: 2px;
+  color: var(--primary-container);
+  opacity: 0.85;
+}
+
+.footer__contact-item span {
+  word-break: break-word;
+  overflow-wrap: break-word;
+}
+
+/* Columns */
+.footer__col-title {
+  font-family: var(--font-display);
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #ffffff;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-bottom: 16px;
+}
+
+.footer__links li {
+  margin-bottom: 10px;
+}
+
+.footer__links a {
+  font-size: 0.875rem;
+  color: rgba(234, 241, 255, 0.6);
+  transition: color var(--transition-fast);
+}
+
+.footer__links a:hover {
+  color: var(--primary-container);
+}
+
+/* Hours */
+.footer__hours li {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+  font-size: 0.85rem;
+  color: rgba(234, 241, 255, 0.6);
+  gap: 8px;
+}
+
+.footer__hours-day {
+  font-weight: 500;
+  color: rgba(234, 241, 255, 0.8);
+  white-space: nowrap;
+}
+
+.footer__hours-time {
+  white-space: nowrap;
+  color: rgba(234, 241, 255, 0.6);
+}
+
+.footer__hours-note {
+  margin-top: 16px;
+  font-size: 0.82rem;
+  color: rgba(234, 241, 255, 0.75);
+}
+
+/* Bottom */
+.footer__bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 24px 0;
+  border-top: 1px solid rgba(234, 241, 255, 0.08);
+}
+
+.footer__copyright {
+  font-size: 0.8rem;
+  color: rgba(234, 241, 255, 0.4);
+}
+
+.footer__socials {
+  display: flex;
+  gap: 12px;
+}
+
+.footer__social {
+  width: 38px;
+  height: 38px;
+  border-radius: var(--radius-full);
+  background: rgba(234, 241, 255, 0.06);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgba(234, 241, 255, 0.6);
+  transition: all var(--transition-fast);
+}
+
+.footer__social:hover {
+  background: var(--primary-container);
+  color: var(--on-primary-container);
+  transform: translateY(-2px);
+}
+
+/* ========================================
+   RESPONSIVE
+   ======================================== */
+@media (max-width: 1024px) {
+  .footer__top {
+    grid-template-columns: 1.5fr 1fr 1fr;
+    gap: 32px;
+  }
+  .footer__top > .footer__col:last-child {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 768px) {
+  .footer {
+    padding: 48px 0 0;
+  }
+  .footer__top {
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+  }
+  .footer__brand {
+    grid-column: 1 / -1;
+  }
+  .footer__logo-img {
+    width: 40px;
+    height: 40px;
+  }
+  .footer__hours li {
+    flex-direction: column;
+    gap: 2px;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer {
+    padding: 36px 0 0;
+  }
+  .footer__top {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .footer__brand {
+    grid-column: auto;
+  }
+  .footer__logo-img {
+    width: 36px;
+    height: 36px;
+  }
+  .footer__tagline {
+    font-size: 0.82rem;
+    max-width: 100%;
+  }
+  .footer__col-title {
+    font-size: 0.8rem;
+  }
+  .footer__hours li {
+    flex-direction: column;
+    gap: 2px;
+    font-size: 0.82rem;
+  }
+  .footer__hours-note {
+    font-size: 0.78rem;
+  }
+  .footer__bottom {
+    flex-direction: column;
+    gap: 16px;
+    text-align: center;
+  }
+  .footer__contact-item {
+    font-size: 0.78rem;
+  }
+  .footer__logo-mark {
+    width: 44px;
+    height: 44px;
+  }
+  .footer__logo-icon {
+    font-size: 1.1rem;
+  }
+  .footer__logo-name {
+    font-size: 1.1rem;
+  }
+  .footer__logo-tagline {
+    font-size: 0.68rem;
+  }
+}
+
+@media (max-width: 360px) {
+  .footer__logo-mark {
+    width: 38px;
+    height: 38px;
+    border-radius: 10px;
+  }
+  .footer__logo-icon {
+    font-size: 0.95rem;
+  }
+  .footer__logo-name {
+    font-size: 1rem;
+  }
+  .footer__logo-tagline {
+    font-size: 0.6rem;
+  }
+  .footer__contact-item {
+    font-size: 0.75rem;
+  }
+}
